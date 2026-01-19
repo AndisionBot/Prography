@@ -1,7 +1,7 @@
 Necromunda: Gang War
 ====================
 
-#### Contents ####
+# Palm
 
 * [Overview][]
 * [Links][]
