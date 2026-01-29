@@ -1,7 +1,7 @@
 Necromunda: Gang War
 ====================
 
-# Palm
+# Kerberos
 
 * [Overview][]
 * [Links][]
