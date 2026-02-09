@@ -1,7 +1,7 @@
 Necromunda: Gang War
 ====================
 
-# Kerberos
+# REC
 
 * [Overview][]
 * [Links][]
