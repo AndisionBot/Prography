@@ -1,7 +1,7 @@
 Necromunda: Gang War
 ====================
 
-# REC
+# NECTO
 
 * [Overview][]
 * [Links][]
