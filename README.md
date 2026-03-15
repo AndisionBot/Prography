@@ -1,7 +1,7 @@
 Necromunda: Gang War
 ====================
 
-# streaming
+# Prography
 
 * [Overview][]
 * [Links][]
